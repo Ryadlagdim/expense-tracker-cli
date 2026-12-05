@@ -13,11 +13,13 @@ A small command-line expense tracker in pure Python (standard library only), wit
 ## Usage
 
 ```bash
-./expense-tracker add 12.50 food -d "lunch with friends"
-./expense-tracker add 30 transport --date 2026-01-14
-./expense-tracker list --month 2026-01
-./expense-tracker summary
+python expense-tracker add 12.50 food -d "lunch with friends"
+python expense-tracker add 30 transport --date 2026-01-14
+python expense-tracker list --month 2026-01
+python expense-tracker summary
 ```
+
+`python -m expense_tracker ...` works too, and on Linux/macOS you can run `./expense-tracker ...`.
 
 Example summary output:
 
