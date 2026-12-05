@@ -1,0 +1,5 @@
+#!/usr/bin/env python3
+"""Wrapper so the CLI runs without installing anything."""
+from expense_tracker.cli import main
+
+raise SystemExit(main())
