@@ -2,6 +2,12 @@
 
 A small command-line expense tracker in pure Python (standard library only), with a clean module layout and a full unit-test suite.
 
+## Screenshots
+
+![CLI session](screenshots/cli.png)
+
+_Captured from a real run of the CLI._
+
 ## Features
 
 - Record expenses with amount, category, description and date
